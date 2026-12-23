@@ -21,6 +21,7 @@
 			"SupportedTargetPlatforms": [
 				"Win64"
 			]
-		}
+		},
+		
 	]
 }
